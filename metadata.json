@@ -1,0 +1,6 @@
+{
+  "name": "Akıllı Gardırop Sistemi",
+  "description": "Yapay zeka destekli akıllı gardırop ve kombin öneri sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
